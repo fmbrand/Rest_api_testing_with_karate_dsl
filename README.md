@@ -1,4 +1,4 @@
-# 6amMart API Automation (Karate DSL)
+# API Automation (Karate DSL)
 
 Two kinds of tests live side by side, each with its own runner and report:
 
